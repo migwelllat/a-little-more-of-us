@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#eaf4fc">
+  <meta name="description" content="A little more of us — photos, memories, notes, and the little things that make us us.">
+  <title>A Little More of Us ♡</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="page-glow page-glow--one" aria-hidden="true"></div>
+  <div class="page-glow page-glow--two" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" data-view="home" aria-label="A Little More of Us home">
+      <span class="brand-mark" aria-hidden="true">✿</span>
+      <span>A Little More <em>of Us</em></span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <button class="nav-link is-active" data-view="home" aria-current="page">Home</button>
+      <button class="nav-link" data-view="photos">The Photos</button>
+      <button class="nav-link" data-view="memories">Our Memories</button>
+      <button class="nav-link" data-view="notes">Notes for You</button>
+      <button class="nav-link" data-view="little-things">Little Things</button>
+    </nav>
+
+    <button class="sunflower-secret" id="sunflowerSecret" type="button" aria-label="A tiny secret" title="A tiny secret">✿</button>
+  </header>
+
+  <main id="mainContent">
+    <!-- HOME -->
+    <section class="view is-visible" id="home" aria-labelledby="homeTitle">
+      <div class="home-layout">
+        <div class="home-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE CORNER OF THE INTERNET</p>
+          <h1 id="homeTitle">Hi, <span>Baby.</span></h1>
+          <p class="home-lead">The photos, the little traditions, and the moments I want to keep.</p>
+          <p class="home-note">I made a place for all these little pieces of us. Have a look around.</p>
+          <button class="primary-button" data-view="photos">Come take a look <span aria-hidden="true">↗</span></button>
+          <div class="home-footnote"><span class="tiny-sunflower">✿</span> made with you in mind, always.</div>
+        </div>
+
+        <div class="home-feature">
+          <div class="photo-frame photo-frame--hero">
+            <img src="assets/images/us/us-couple-portrait.webp" alt="A close portrait of the two of you together" fetchpriority="high">
+            <span class="photo-tape" aria-hidden="true"></span>
+          </div>
+          <div class="feature-caption">
+            <span class="caption-dot"></span>
+            <span>one of my favourite pictures of us</span>
+            <span class="caption-heart" aria-hidden="true">♡</span>
+          </div>
+          <span class="floating-sparkle sparkle-one" aria-hidden="true">✧</span>
+          <span class="floating-sparkle sparkle-two" aria-hidden="true">✦</span>
+          <span class="floating-flower" aria-hidden="true">✿</span>
+        </div>
+      </div>
+
+      <div class="home-section-intro">
+        <div>
+          <p class="eyebrow">A FEW PLACES TO WANDER</p>
+          <h2>Where should we go?</h2>
+        </div>
+        <p class="section-aside">Pick whatever catches your eye.</p>
+      </div>
+
+      <div class="destination-grid">
+        <button class="destination-card destination-card--photos" data-view="photos">
+          <span class="destination-icon">▧</span><span class="destination-title">The Photos</span><span class="destination-copy">A few faces I never get tired of seeing.</span><span class="destination-arrow">↗</span>
+        </button>
+        <button class="destination-card destination-card--memories" data-view="memories">
+          <span class="destination-icon">◷</span><span class="destination-title">Our Memories</span><span class="destination-copy">Little moments worth keeping.</span><span class="destination-arrow">↗</span>
+        </button>
+        <button class="destination-card destination-card--notes" data-view="notes">
+          <span class="destination-icon">✉</span><span class="destination-title">Notes for You</span><span class="destination-copy">A few things I want you to remember.</span><span class="destination-arrow">↗</span>
+        </button>
+        <button class="destination-card destination-card--little" data-view="little-things">
+          <span class="destination-icon">✧</span><span class="destination-title">Little Things</span><span class="destination-copy">The random, silly, very-us things.</span><span class="destination-arrow">↗</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- PHOTOS -->
+    <section class="view" id="photos" aria-labelledby="photosTitle" hidden>
+      <div class="section-heading">
+        <p class="eyebrow">A FEW FRAMES I WANTED TO KEEP</p>
+        <h1 id="photosTitle">The <span>Photos.</span></h1>
+        <p>Some of my favourite views. Tap any photo to see it a little bigger.</p>
+      </div>
+
+      <div class="filter-row" role="group" aria-label="Filter photographs">
+        <button class="filter-button is-selected" data-filter="all" aria-pressed="true">Everything</button>
+        <button class="filter-button" data-filter="baby" aria-pressed="false">Baby</button>
+        <button class="filter-button" data-filter="us" aria-pressed="false">Us</button>
+        <button class="filter-button" data-filter="photobooth" aria-pressed="false">Photobooth</button>
+      </div>
+
+      <div class="photo-grid" id="photoGrid">
+        <button class="photo-card photo-card--tall" data-category="us" data-full="assets/images/us/us-couple-portrait.webp" data-caption="A close little moment together.">
+          <img src="assets/images/us/us-couple-portrait.webp" alt="The two of you together" loading="lazy"><span class="photo-card-caption">The two of us <i>♡</i></span>
+        </button>
+        <button class="photo-card" data-category="baby" data-full="assets/images/baby/baby-night-out.jpeg" data-caption="A portrait of Baby out and about.">
+          <img src="assets/images/baby/baby-night-out.jpeg" alt="Baby in a black top and light jeans" loading="lazy"><span class="photo-card-caption">Baby <i>♡</i></span>
+        </button>
+        <button class="photo-card" data-category="photobooth" data-full="assets/images/us/us-photobooth-collage.jpeg" data-caption="Four photobooth frames, four little expressions.">
+          <img src="assets/images/us/us-photobooth-collage.jpeg" alt="A four-frame photobooth collage of the two of you" loading="lazy"><span class="photo-card-caption">Photobooth moments <i>♡</i></span>
+        </button>
+        <button class="photo-card photo-card--wide" data-category="baby" data-full="assets/images/baby/baby-striped-top.webp" data-caption="One of Baby's portraits.">
+          <img src="assets/images/baby/baby-striped-top.webp" alt="Baby wearing a striped top" loading="lazy"><span class="photo-card-caption">Pretty as always <i>♡</i></span>
+        </button>
+        <button class="photo-card" data-category="baby" data-full="assets/images/baby/baby-sleepy-selfie.jpeg" data-caption="A sleepy little selfie.">
+          <img src="assets/images/baby/baby-sleepy-selfie.jpeg" alt="Baby smiling in a close-up selfie" loading="lazy"><span class="photo-card-caption">Sleepy selfie <i>♡</i></span>
+        </button>
+        <button class="photo-card photo-card--tall" data-category="us" data-full="assets/images/us/us-photobooth-strip.jpeg" data-caption="The photobooth strip with all its little variations.">
+          <img src="assets/images/us/us-photobooth-strip.jpeg" alt="A contact sheet of the two of you in a photobooth" loading="lazy"><span class="photo-card-caption">The photobooth strip <i>♡</i></span>
+        </button>
+        <button class="photo-card photo-card--wide" data-category="baby" data-full="assets/images/baby/baby-bedroom-photo.webp" data-caption="A casual photo of Baby at home.">
+          <img src="assets/images/baby/baby-bedroom-photo.webp" alt="A casual photo of Baby sitting on a bed" loading="lazy"><span class="photo-card-caption">Just you being you <i>♡</i></span>
+        </button>
+      </div>
+      <p class="quiet-note">The original photographs are kept as supplied. Captions can be changed to your own words in <code>js/script.js</code>.</p>
+    </section>
+
+    <!-- MEMORIES -->
+    <section class="view" id="memories" aria-labelledby="memoriesTitle" hidden>
+      <div class="section-heading">
+        <p class="eyebrow">THE LITTLE THINGS ADD UP</p>
+        <h1 id="memoriesTitle">Our <span>Memories.</span></h1>
+        <p>A small shelf for moments, rituals, and things that remind me of us.</p>
+      </div>
+
+      <div class="memory-intro-card">
+        <div class="memory-intro-mark">✿</div>
+        <div><p class="eyebrow">NO RUSH, NO PERFECT TIMELINE</p><h2>We can keep adding to this.</h2><p>Some memories have a date. Some are just little things we do so often that they become ours.</p></div>
+      </div>
+
+      <div class="memory-list">
+        <article class="memory-item">
+          <div class="memory-marker">01</div>
+          <div class="memory-content">
+            <span class="memory-kind">A PHOTOBOOTH MOMENT</span>
+            <h2>Four frames, a lot of expressions.</h2>
+            <p>A tiny collection of us being us. The kind of pictures that make me smile just by looking at them.</p>
+            <button class="text-button" data-view="photos" data-filter-after="photobooth">See the photobooth pictures <span>↗</span></button>
+          </div>
+          <img src="assets/images/us/us-photobooth-collage.jpeg" alt="Photobooth collage of the two of you" loading="lazy">
+        </article>
+        <article class="memory-item">
+          <div class="memory-marker">02</div>
+          <div class="memory-content">
+            <span class="memory-kind">A LITTLE TRADITION</span>
+            <h2>The Angkas handshake.</h2>
+            <p>When a date ends and you get on your Angkas, there's our little handshake before you go. A simple ritual, but it's ours.</p>
+            <button class="text-button" data-view="little-things">Open Handshake.exe <span>↗</span></button>
+          </div>
+          <div class="memory-doodle" aria-hidden="true">🤝</div>
+        </article>
+        <article class="memory-item">
+          <div class="memory-marker">03</div>
+          <div class="memory-content">
+            <span class="memory-kind">THE SOUNDTRACK</span>
+            <h2>One song. Just this one.</h2>
+            <p>“Nothing” by Bruno Major. No playlist needed.</p>
+            <button class="text-button" id="playFromMemory">Play our song <span>♪</span></button>
+          </div>
+          <div class="memory-doodle music-doodle" aria-hidden="true">♫</div>
+        </article>
+      </div>
+      <p class="quiet-note">I haven't added dates because you haven't given me the dates yet. We can add them whenever you want.</p>
+    </section>
+
+    <!-- NOTES -->
+    <section class="view" id="notes" aria-labelledby="notesTitle" hidden>
+      <div class="section-heading">
+        <p class="eyebrow">A FEW WORDS, JUST FOR YOU</p>
+        <h1 id="notesTitle">Notes <span>for You.</span></h1>
+        <p>Not a grand speech. Just a few things I want you to remember.</p>
+      </div>
+
+      <article class="letter-card">
+        <div class="letter-topline"><span>01 · A NOTE FOR BABY</span><span class="letter-flower">✿</span></div>
+        <div class="letter-preview" id="letterPreview">
+          <p class="letter-greeting">Hi, Baby. <span>♡</span></p>
+          <p>I made this little space because I wanted to put some of our moments together somewhere.</p>
+          <p class="letter-fade">Somewhere we could look back at, whenever we feel like remembering them...</p>
+          <button class="primary-button letter-open-button" id="openLetter">Read the whole note <span aria-hidden="true">↓</span></button>
+        </div>
+        <div class="letter-full" id="letterFull" hidden>
+          <p class="letter-greeting">Hi, Baby. <span>♡</span></p>
+          <p>I made this little space because I wanted to put some of our moments together somewhere. Somewhere we could look back at, whenever we feel like remembering them.</p>
+          <p>I know some of the things you'll find here might seem ordinary. Just pictures, random memories, songs, and little things we've gotten used to doing. But I think that's what makes them special to me.</p>
+          <p>Like our photobooth pictures, for example. Or that little handshake we always do before you ride your Angkas. It's such a simple thing, but it's become one of those moments that I associate with us. It's funny how something so small can become something I wouldn't want to miss.</p>
+          <p>I guess I just want you to know that I appreciate these things. Not just the big dates or the special occasions, but also the ordinary moments in between.</p>
+          <p>I hope whenever you explore this website, you'll find something that makes you smile, reminds you of a memory, or makes you think of us.</p>
+          <p>There's still so much more I want to experience with you, Baby. More pictures to take, songs to listen to, places to visit, and probably a lot more handshakes before you go home.</p>
+          <p>I love you, Baby. Always remember that.</p>
+          <p class="letter-signoff">Love,<br>Me <span>♡</span></p>
+          <button class="text-button" id="closeLetter">Fold it back up ↑</button>
+        </div>
+        <div class="letter-bottomline"><span>WITH LOVE</span><span>♡</span></div>
+      </article>
+
+      <div class="open-when-heading"><div><p class="eyebrow">FOR DIFFERENT KIND OF DAYS</p><h2>Open when...</h2></div><p>Pick one. There's a note inside.</p></div>
+      <div class="open-when-grid">
+        <button class="open-when-card" data-note="miss"><span class="open-when-icon">☁</span><strong>you miss me</strong><span>open this one ↗</span></button>
+        <button class="open-when-card" data-note="heavy"><span class="open-when-icon">♡</span><strong>things feel heavy</strong><span>open this one ↗</span></button>
+        <button class="open-when-card" data-note="smile"><span class="open-when-icon">☀</span><strong>you need a smile</strong><span>open this one ↗</span></button>
+      </div>
+    </section>
+
+    <!-- LITTLE THINGS -->
+    <section class="view" id="little-things" aria-labelledby="littleThingsTitle" hidden>
+      <div class="section-heading">
+        <p class="eyebrow">THE RANDOM, SILLY, VERY-US THINGS</p>
+        <h1>Little <span>Things.</span></h1>
+        <p>Some things don't need a whole explanation. They just make us smile.</p>
+      </div>
+
+      <div class="protocol-card">
+        <div class="protocol-top"><span class="protocol-tag">SPECIAL FEATURE · 001</span><span class="protocol-status"><i></i> READY</span></div>
+        <div class="protocol-center">
+          <div class="handshake-icon" aria-hidden="true">🤝</div>
+          <p class="eyebrow">PRE-DEPARTURE CHECKLIST</p>
+          <h2>Handshake<span>.exe</span></h2>
+          <p class="protocol-description">A date isn't officially over until the handshake is done. You know the drill, Baby.</p>
+          <button class="primary-button protocol-button" id="runHandshake">Run handshake protocol <span>→</span></button>
+          <div class="protocol-result" id="protocolResult" aria-live="polite" hidden>
+            <span class="result-check">✓</span>
+            <strong>Handshake successful.</strong>
+            <p>Ingat, Baby! ♡</p>
+            <span class="result-small">PROTOCOL COMPLETE · UNTIL THE NEXT DATE</span>
+          </div>
+        </div>
+        <div class="protocol-bottom"><span>ANGKAS DEPARTURE SYSTEM</span><span>HSE-001</span></div>
+      </div>
+
+      <div class="surprise-layout">
+        <div class="surprise-copy"><p class="eyebrow">A RANDOM LITTLE REMINDER</p><h2>Pick a little something.</h2><p>Tap the button. Let's see what you get.</p></div>
+        <div class="surprise-machine">
+          <div class="surprise-message" id="surpriseMessage" aria-live="polite">Your random reminder will show up here.</div>
+          <button class="secondary-button" id="surpriseButton">Surprise me <span>✧</span></button>
+        </div>
+      </div>
+
+      <div class="hidden-note" id="hiddenNote" hidden>
+        <span class="hidden-note-flower">✿</span>
+        <p class="eyebrow">YOU FOUND THE LITTLE SECRET</p>
+        <h2>Well, hello again, Baby.</h2>
+        <p>There isn't a big secret. I just wanted to hide one more little thing for you to find. ♡</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>just a little more of us <b>♡</b></span>
+    <span>made for Baby</span>
+  </footer>
+
+  <!-- Persistent one-song player. It never starts automatically. -->
+  <aside class="music-player" aria-label="Music player">
+    <div class="music-disc" aria-hidden="true"><span>♫</span></div>
+    <div class="music-meta"><strong>Nothing</strong><span>Bruno Major</span></div>
+    <button class="player-control" id="playPause" type="button" aria-label="Play Nothing" aria-pressed="false"><span id="playIcon">▶</span></button>
+    <div class="player-progress-wrap">
+      <input id="musicProgress" class="music-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Song position">
+      <div class="music-times"><span id="currentTime">0:00</span><span id="duration">0:00</span></div>
+    </div>
+    <audio id="ourSong" preload="metadata" src="assets/audio/bruno-major-nothing.mp3"></audio>
+  </aside>
+
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <button class="mobile-nav-link is-active" data-view="home" aria-current="page"><span>⌂</span><small>Home</small></button>
+    <button class="mobile-nav-link" data-view="photos"><span>▧</span><small>Photos</small></button>
+    <button class="mobile-nav-link" data-view="memories"><span>◷</span><small>Memories</small></button>
+    <button class="mobile-nav-link" data-view="notes"><span>✉</span><small>Notes</small></button>
+    <button class="mobile-nav-link" data-view="little-things"><span>✧</span><small>More</small></button>
+  </nav>
+
+  <dialog class="lightbox" id="photoLightbox" aria-label="Photograph viewer">
+    <button class="lightbox-close" id="closeLightbox" aria-label="Close photograph">×</button>
+    <img id="lightboxImage" src="" alt="">
+    <p id="lightboxCaption"></p>
+  </dialog>
+
+  <dialog class="message-dialog" id="openWhenDialog">
+    <button class="dialog-close" id="closeMessage" aria-label="Close message">×</button>
+    <div class="message-dialog-flower">✿</div>
+    <p class="eyebrow" id="openWhenEyebrow">A NOTE FOR YOU</p>
+    <h2 id="openWhenTitle">Hi, Baby.</h2>
+    <p id="openWhenMessage"></p>
+    <span class="message-signoff">I'm always cheering for you. ♡</span>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
